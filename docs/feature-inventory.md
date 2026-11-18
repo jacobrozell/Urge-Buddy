@@ -2,8 +2,8 @@
 
 Living register for the recovery overhaul. Every new feature starts as **Planned** until the phase that builds it lands.
 
-**Last reviewed:** 2026-11-01
-**Stage:** Overhaul in progress
+**Last reviewed:** 2026-11-17
+**Stage:** Shipped 1.0.0 (tag `1.0.0` on `dd98dff`)
 
 ## Status legend
 

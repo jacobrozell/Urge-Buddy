@@ -11,7 +11,7 @@ Status legend: `[ ]` todo · `[x]` done
 | **Archive** | Xcode Cloud `Release` workflow. Push the branch first, then run [`DaRules/scripts/trigger-xcode-cloud.sh`](../../../../DaRules/scripts/trigger-xcode-cloud.sh) `start UrgeBuddy <branch>`. The build runs on the remote branch. |
 | **Status** | [`../project-status.md`](../project-status.md) |
 
-**Last updated:** 2026-11-04
+**Last updated:** 2026-11-17
 
 ---
 
@@ -64,6 +64,6 @@ From [Decisions for the owner](../../ongoing/ui-polish-plan.md#decisions-for-the
 
 ## Submit
 
-- [ ] Every item above is checked or waived
-- [ ] Add for Review and submit version 1.0
-- [ ] After approval: tag `1.0.0` on `main`, and update [`project-status.md`](../project-status.md) and [`feature-inventory.md`](../feature-inventory.md). What's New waits for the first update.
+- [x] Shipped 2026-11-17. Optional review lanes and the simulator matrix stayed open.
+- [x] Add for Review and submit version 1.0 — released 2026-11-17
+- [x] After approval: tagged `1.0.0` on `main` at `dd98dff`, and updated [`project-status.md`](../project-status.md) and [`feature-inventory.md`](../feature-inventory.md). What's New waits for the first update.
